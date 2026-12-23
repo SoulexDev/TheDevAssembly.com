@@ -1,20 +1,63 @@
-.game_showcase {
-    border-style: solid;
-    border-width: 4px 0px 0px 0px;
-    border-color: blue black black black;
-    background-color: rgb(183, 183, 183);
-    padding: 8px;
-    margin: 4px;
-    transition: ease-out 250ms;
+.background{
+    background-color: red;
+    margin: 0;
+}
+.game_list_container{
+    margin: 0 4rem 0 4rem;
+    padding: 4rem 8rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+.game_container {
+    border-radius: 1rem;
+
+    background-color: black;
+    color: red;
 }
 .split_box {
     display: flex;
-    justify-content: flex-start;
-    gap: 4px;
-}
-.game_showcase:hover {
-    border-top-width: 8px;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 2rem;
+    margin: 0;
+    padding: 1rem;
+
+    border-width: 0.2rem 0 0 0;
+    border-color: red;
+    border-style: solid;
 }
 .column {
-    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+.row_fill {
+    width: 100%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.raw{
+    margin: 0;
+    padding: 1rem;
+}
+.btn{
+    background-color: black;
+    color: red;
+    border-color: red;
+    border-width: 0.2rem;
+    border-style: solid;
+    padding: 0.5rem;
+    box-shadow: -0.2rem 0.2rem red;
+
+    transition: 0.1s;
+}
+.btn:hover{
+    background-color: red;
+    color: black;
 }
