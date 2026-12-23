@@ -1,0 +1,20 @@
+.game_showcase {
+    border-style: solid;
+    border-width: 4px 0px 0px 0px;
+    border-color: blue black black black;
+    background-color: rgb(183, 183, 183);
+    padding: 8px;
+    margin: 4px;
+    transition: ease-out 250ms;
+}
+.split_box {
+    display: flex;
+    justify-content: flex-start;
+    gap: 4px;
+}
+.game_showcase:hover {
+    border-top-width: 8px;
+}
+.column {
+    flex: 1;
+}
